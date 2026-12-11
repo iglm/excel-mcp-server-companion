@@ -1,0 +1,27 @@
+{
+  "archivo": "/home/hatch/workspace/excel-mcp-uso-real/sintetico/sintetico-es-co.xlsx",
+  "hojas": {
+    "Datos": {
+      "dimension": "A1:F4",
+      "max_row": 4,
+      "max_column": 6
+    },
+    "SoloA1": {
+      "dimension": "A1:A1",
+      "max_row": 1,
+      "max_column": 1
+    }
+  },
+  "formatos_es_CO": {
+    "B2": "#,##0.00",
+    "C2": "[$-es-CO]#,##0",
+    "D2": "dd/mm/yyyy",
+    "E2": "0.00%",
+    "F2": "[$-es-CO]#,##0.00"
+  },
+  "comparacion_celda_a_celda": {
+    "libreoffice": "re-guardado ok",
+    "celdas_comparadas": 25,
+    "diferencias": []
+  }
+}
