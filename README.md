@@ -38,17 +38,20 @@ Evidencia: [`evidencia/uso-real-sintetico-2026-12-11.json`](evidencia/uso-real-s
 python3 scripts/uso_real_sintetico.py /tmp/sintetico-es-co.xlsx
 ```
 
-## Pendiente honesto
+## Estado 2026-12-12
 
-La ejecución del servidor MCP upstream (instalar/correr su código) quedó **en pausa
-por una alerta de seguridad del entorno** sobre el contenido clonado; no se ejecutó.
-El siguiente paso es correr `scripts/mcp_probe.py` contra el servidor ya instalado
-por la vía oficial (`uvx excel-mcp-server`) cuando Lucas lo autorice expresamente,
-y registrar ahí las fricciones reales de las herramientas MCP (`create_workbook`,
-`write_range`, `describe_sheet`, `read_range` con `formatted=true`).
+- PR externo **#318 fusionado** por el mantenedor (etiqueta de idioma en
+  formato moneda). Upstream sin issues ni PR abiertos al revisar hoy.
+- Fricción **F1** registrada sin PR aún: `export_csv formatted=true` ignora
+  la sección de texto `@` (`Café pergamino` con `@" kg"` pierde el « kg»).
+  Expectativa probada en `scripts/check_text_section.py`. No se abre PR
+  nuevo sin re-reproducir contra el `main` fusionado, verificador distinto
+  y compuerta de duplicados/licencia/CONTRIBUTING el mismo día.
+- Detalle completo y F2/F3 en [`FRICCIONES.md`](FRICCIONES.md).
 
 ## Archivos
 
-- [`FRICCIONES.md`](FRICCIONES.md) — bitácora de fricciones reproducibles (vacía = ninguna probada aún).
+- [`FRICCIONES.md`](FRICCIONES.md) — bitácora de fricciones reproducibles (F1/F2/F3 y PR #318 fusionado).
+- [`scripts/check_text_section.py`](scripts/check_text_section.py) — expectativa sintética de la sección de texto `@` (F1).
 - [`PLAN-14-DIAS.md`](PLAN-14-DIAS.md) — plan de uso real de 14 días.
 - [`LICENSE`](LICENSE) — MIT.
