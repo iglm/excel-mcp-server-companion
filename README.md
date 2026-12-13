@@ -56,15 +56,6 @@ python3 scripts/uso_real_sintetico.py /tmp/sintetico-es-co.xlsx
 - [`PLAN-14-DIAS.md`](PLAN-14-DIAS.md) — plan de uso real de 14 días.
 - [`LICENSE`](LICENSE) — MIT.
 
+---
 
-## Estado, uso y privacidad (revisión 2026-12-13)
-
-**Qué hace:** Companion MIT de Lucas Mateo Tabares Franco para uso real de haris-musa/excel-mcp-server: Excel sintetico es-CO, dimension A1, comparacion celda a celda, fricciones reproducibles. Sin uso real no hay PR.
-
-**Estado:** activo y en mantenimiento por la casa; revisión de documentación del 2026-12-13.
-
-**Uso:** seguir *Archivos*; todo caso se reproduce con Excel sintético antes de proponer un parche aguas arriba.
-
-**Privacidad:** sin claves, tokens, credenciales ni datos personales u operativos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro.
-
-**Autor:** Lucas Mateo Tabares Franco.
+*Cierre (revisión 2026-12-13): activo y en mantenimiento por la casa. Uso: seguir Archivos; todo caso se reproduce con Excel sintético antes de proponer un parche aguas arriba. Sin claves, tokens ni datos privados en este README; los secretos viven fuera del repositorio, en el almacén seguro. Autor: Lucas Mateo Tabares Franco.*
