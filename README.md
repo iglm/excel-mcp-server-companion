@@ -20,6 +20,25 @@ flowchart LR
     B --> H[Comparación celda a celda<br/>LibreOffice re-guardado]
 ```
 
+## Qué hace
+
+- Reproduce con Excel sintético (formato es-CO) las fricciones reales de
+  `excel-mcp-server` antes de proponer cualquier parche aguas arriba.
+- Guarda la expectativa probada de cada fricción como script y evidencia
+  JSON, para que el arreglo se pueda verificar sin datos privados.
+- Mantiene la bitácora de fricciones y el plan de uso real de 14 días.
+
+## Uso
+
+```bash
+python3 scripts/uso_real_sintetico.py /tmp/sintetico-es-co.xlsx
+python3 scripts/check_text_section.py
+```
+
+Todo caso nuevo se reproduce primero con un Excel sintético; si la
+fricción es real, pequeña y no está duplicada aguas arriba, se prepara
+el parche con verificador distinto del productor.
+
 ## Qué se probó el 2026-12-11 (sintético, sin datos privados)
 
 | Prueba | Resultado |
@@ -59,12 +78,20 @@ python3 scripts/uso_real_sintetico.py /tmp/sintetico-es-co.xlsx
   y compuerta de duplicados/licencia/CONTRIBUTING el mismo día.
 - Detalle completo y F2/F3 en [`FRICCIONES.md`](FRICCIONES.md).
 
-## Archivos
+## Estructura
 
 - [`FRICCIONES.md`](FRICCIONES.md) — bitácora de fricciones reproducibles (F1/F2/F3 y PR #318 fusionado).
 - [`scripts/check_text_section.py`](scripts/check_text_section.py) — expectativa sintética de la sección de texto `@` (F1).
 - [`PLAN-14-DIAS.md`](PLAN-14-DIAS.md) — plan de uso real de 14 días.
 - [`LICENSE`](LICENSE) — MIT.
+
+
+## Licencia y crédito
+
+MIT. Autor: **Lucas Mateo Tabares Franco**. Crédito de origen:
+[haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server)
+(MIT, © 2025-2026 Haris Musa), el proyecto que este companion acompaña;
+este repositorio no copia su código, solo lo usa y lo verifica.
 
 ---
 
