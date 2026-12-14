@@ -38,6 +38,16 @@ Evidencia: [`evidencia/uso-real-sintetico-2026-12-11.json`](evidencia/uso-real-s
 python3 scripts/uso_real_sintetico.py /tmp/sintetico-es-co.xlsx
 ```
 
+## Estado 2026-12-13 (M-126)
+
+- Fork sincronizado a upstream **2.5.4**. La fricción **F1 quedó resuelta
+  upstream** en #319 (`fix(csv): apply the text section when exporting
+  formatted text`, 2.5.3): ya no se propone PR por F1. También entraron
+  fixes de cálculo FLOOR/CEILING (#321) y MROUND en 2.5.4, útiles para
+  fórmulas de finca sin cambiar el contrato del companion.
+- Este companion ahora tiene CI propio que corre la expectativa de la
+  sección de texto y el uso sintético es-CO en cada cambio.
+
 ## Estado 2026-12-12
 
 - PR externo **#318 fusionado** por el mantenedor (etiqueta de idioma en
