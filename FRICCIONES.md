@@ -41,3 +41,12 @@ tiene test, no duplica un issue/PR upstream y la revisa un verificador distinto 
 - **F3 etiqueta de idioma en fecha/sin moneda**: misma familia del
   #318 ya fusionado; queda [por verificar] contra el código fusionado
   antes de afirmar que sigue viva. No PR nuevo por esta vía.
+
+## Actualización 2026-12-13 (M-126, sincronización upstream 2.5.4)
+
+- **F1 resuelta upstream**: #319 aplicó la sección de texto al exportar
+  CSV formateado y salió en 2.5.3. Se cierra F1 sin PR propio; la
+  expectativa `scripts/check_text_section.py` queda como regresión en CI.
+- Fixes de cálculo integrados por sincronización: FLOOR/CEILING con
+  número ya en múltiplo (#321) y MROUND con cociente a mitad como Excel
+  (2.5.4). Sin fricción nueva registrada en esta pasada.
